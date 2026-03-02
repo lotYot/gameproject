@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    background-color: midnightblue;
+    justify-content:center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    align-items: center;
+
+}
+
+.choices {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.choice {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition:all 0.3s ease ;
+    background: radial-gradient(circle at 50% 40%, #27304a 0%, #151a2d 55%, #0f1424 85%);
+}
+
+.rock {
+    border: 6px solid #ff3b3b;
+    box-shadow: 0 0 20px #ff3b3b, 0 0 50px #ff3b3b; 
+    
+}
+
+.paper {
+    border: 6px solid #00cfff;
+    box-shadow: 0 0 20px #00cfff, 0 0 50px #00cfff;
+   
+}
+
+.scissors{
+    border: 6px solid #b84dff;
+    box-shadow: 0 0 20px #b84dff, 0 0 50px #b84dff;
+    
+    
+}
+
+.rock:hover{
+    box-shadow: 0 0 35px #ff3b3b, 0 0 75px #ff3b3b;
+    transform: scale(1.1);
+}
+
+.paper:hover {
+    box-shadow: 0 0 35px #00cfff,0 0 75px #00cfff;
+    transform: scale(1.1);
+}
+
+.scissors:hover {
+    box-shadow: 0 0 35px #b84dff, 0 0 75px #b84dff;
+    transform: scale(1.1);
+}
+
+.title-line {
+    width: 60%;
+    height: 2px;
+    margin-left: auto;
+    margin-right: auto;
+    background: linear-gradient(to right,#00cfff,#b84dff)
+}
+
+h1{
+    background: linear-gradient(to right,#00cfff,#b84dff);
+    background-clip: text;
+    color:transparent;
+    text-shadow: 0 0 20px #b84dff;
+}
+
+.score {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+#player-score {
+    color:white;
+    font-size: 27px;
+}
+
+#cpu-score {
+    color:white;
+    font-size: 27px;
+}
+
+.label {
+    color:#00cfff;
+    font-size: 30px;
+}
+
+.labels {
+    color:#b84dff;
+    font-size: 30px;
+}
+
+.choice img {
+    width: 75%;
+    object-fit:contain;
+    height: auto;
+}
+
+.divider {
+    width: 3px;
+    height: 45px;
+    background: linear-gradient(to bottom, #00cfff, #b84dff);
+    border-radius: 3px;
+    box-shadow: 0 0 8px rgba(255,255,255,0.4);
+}
+
+#result-text {
+    text-align: center;
+    font-size: 24px;
+    color: rgba(255,255,255,0.85);
+    text-shadow: 0 0 10px rgba(255,255,255,0.35);
+    letter-spacing: 1px;
+    
+}
+
